@@ -38,3 +38,5 @@ docs/release/2026-11-18/** -text
 app/requirements*.txt text eol=lf
 scripts/restore_app_artifacts.py text eol=lf
 scripts/validate_app_release.py text eol=lf
+# Exclude notebooks from GitHub language statistics
+*.ipynb linguist-detectable=false
